@@ -39,12 +39,13 @@ Projekt powstał na zaliczenie przedmiotu **Analiza źródeł danych** (Politech
 
 ## Zrzuty ekranu
 
-<!-- Dodaj zrzuty do folderu docs/ i odkomentuj poniższe linie:
-![Okno główne](docs/okno.png)
-![Dashboard](docs/dashboard.png)
--->
 
-*(do uzupełnienia: okno główne i dashboard)*
+[Okno główne](docs/main.png)
+[Pokazana lista z wyszukiwarką](docs/list.png)
+[Dashboard](docs/stats.png)
+
+
+
 
 ## Jak to działa
 

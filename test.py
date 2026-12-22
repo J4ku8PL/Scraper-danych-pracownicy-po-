@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 # ====== USTAWIENIA ======
-FOLDER = Path(r"g:\studia\2 rok\Analiza źródeł\Kod")   # Ścieżka do folderu
+FOLDER = Path(r"g:\studia\2rok\Analiza źródeł\Kod")   # Ścieżka do folderu
 NAZWA_PLIKU = "pracownicy_po"   # nazwa pliku
 USUN_STARE_CSV = True           # True = usuwa stare pliki "pracownicy_*.csv" z tego folderu
 TEST = False                    # True = tylko 20 osób (szybki test)
