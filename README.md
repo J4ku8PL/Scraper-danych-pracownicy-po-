@@ -24,7 +24,7 @@ Projekt powstał na zaliczenie przedmiotu **Analiza źródeł danych** (Politech
 - [Prywatność i etyka](#prywatność-i-etyka)
 - [Rozwiązywanie problemów](#rozwiązywanie-problemów)
 - [Technologie](#technologie)
-- [Autorzy](#autorzy)
+- [Autor](#autor)
  
 
 ## Funkcje
