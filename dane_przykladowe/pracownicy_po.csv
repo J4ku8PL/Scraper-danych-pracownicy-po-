@@ -1,0 +1,161 @@
+﻿tytul,imie,nazwisko,jednostka,link,plec,data_pobrania
+,Iwona,Walczak,Dział Administracyjny,https://example.com/pracownicy/iwona-walczak/,K,2026-01-01 12:00:00
+"dr hab. inż., prof. uczelni",Mateusz,Michalak,Katedra Logistyki i Transportu,https://example.com/pracownicy/mateusz-michalak/,M,2026-01-01 12:00:00
+dr,Jakub,Nowak,Katedra Systemów Cyfrowych,https://example.com/pracownicy/jakub-nowak/,M,2026-01-01 12:00:00
+,Szymon,Witkowski,Katedra Mechaniki Stosowanej,https://example.com/pracownicy/szymon-witkowski/,M,2026-01-01 12:00:00
+mgr inż.,Rafał,Walczak,Katedra Matematyki Stosowanej; Instytut Automatyki Przemysłowej,https://example.com/pracownicy/rafal-walczak/,M,2026-01-01 12:00:00
+dr,Alicja,Michalak,Dział Obsługi Studentów,https://example.com/pracownicy/alicja-michalak/,K,2026-01-01 12:00:00
+"dr hab. inż., prof. uczelni",Marta,Rutkowska,Katedra Systemów Cyfrowych,https://example.com/pracownicy/marta-rutkowska/,K,2026-01-01 12:00:00
+,Dariusz,Jaworski,Katedra Mechaniki Stosowanej,https://example.com/pracownicy/dariusz-jaworski/,M,2026-01-01 12:00:00
+,Iwona,Kowalska,Katedra Logistyki i Transportu,https://example.com/pracownicy/iwona-kowalska/,K,2026-01-01 12:00:00
+,Szymon,Zieliński,Katedra Zarządzania Procesami,https://example.com/pracownicy/szymon-zielinski/,M,2026-01-01 12:00:00
+,Tomasz,Pawlak,Katedra Matematyki Stosowanej,https://example.com/pracownicy/tomasz-pawlak/,M,2026-01-01 12:00:00
+prof. dr hab. inż.,Aleksandra,Wieczorek,Instytut Nauk o Środowisku,https://example.com/pracownicy/aleksandra-wieczorek/,K,2026-01-01 12:00:00
+,Ewa,Król,Katedra Analizy Danych,https://example.com/pracownicy/ewa-krol/,K,2026-01-01 12:00:00
+dr,Robert,Witkowski,Katedra Systemów Cyfrowych,https://example.com/pracownicy/robert-witkowski/,M,2026-01-01 12:00:00
+mgr inż.,Dariusz,Dudek,Dział Informatyki,https://example.com/pracownicy/dariusz-dudek/,M,2026-01-01 12:00:00
+dr,Tomasz,Nowicki,Katedra Logistyki i Transportu,https://example.com/pracownicy/tomasz-nowicki/,M,2026-01-01 12:00:00
+dr,Mateusz,Górski,Instytut Nauk o Środowisku,https://example.com/pracownicy/mateusz-gorski/,M,2026-01-01 12:00:00
+,Natalia,Dąbrowska,Katedra Analizy Danych; Instytut Automatyki Przemysłowej,https://example.com/pracownicy/natalia-dabrowska/,K,2026-01-01 12:00:00
+mgr inż.,Ewa,Grabowska,Katedra Analizy Danych,https://example.com/pracownicy/ewa-grabowska/,K,2026-01-01 12:00:00
+,Grzegorz,Dąbrowski-Szewczyk,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/grzegorz-dabrowski-szewczyk/,M,2026-01-01 12:00:00
+,Paweł,Baran,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/pawel-baran/,M,2026-01-01 12:00:00
+,Andrzej,Adamczyk,Dział Informatyki,https://example.com/pracownicy/andrzej-adamczyk/,M,2026-01-01 12:00:00
+mgr,Natalia,Malinowska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/natalia-malinowska/,K,2026-01-01 12:00:00
+,Katarzyna,Wójcik,Instytut Nauk o Środowisku,https://example.com/pracownicy/katarzyna-wojcik/,K,2026-01-01 12:00:00
+dr,Justyna,Jabłońska,Katedra Zarządzania Procesami,https://example.com/pracownicy/justyna-jablonska/,K,2026-01-01 12:00:00
+mgr inż.,Renata,Kozłowska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/renata-kozlowska/,K,2026-01-01 12:00:00
+mgr,Szymon,Kamiński,Katedra Analizy Danych,https://example.com/pracownicy/szymon-kaminski/,M,2026-01-01 12:00:00
+dr hab.,Krzysztof,Nowicki,Instytut Nauk o Środowisku,https://example.com/pracownicy/krzysztof-nowicki/,M,2026-01-01 12:00:00
+mgr,Alicja,Sikora,Biblioteka Główna,https://example.com/pracownicy/alicja-sikora/,K,2026-01-01 12:00:00
+dr,Michał,Malinowski,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/michal-malinowski/,M,2026-01-01 12:00:00
+mgr inż.,Barbara,Pawłowska,Dział Administracyjny,https://example.com/pracownicy/barbara-pawlowska/,K,2026-01-01 12:00:00
+mgr inż.,Iwona,Górska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/iwona-gorska/,K,2026-01-01 12:00:00
+dr,Ewa,Piotrowska-Lewandowska,Biblioteka Główna,https://example.com/pracownicy/ewa-piotrowska-lewandowska/,K,2026-01-01 12:00:00
+dr inż.,Szymon,Jankowski,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/szymon-jankowski/,M,2026-01-01 12:00:00
+dr inż.,Mariusz,Krawczyk,Katedra Matematyki Stosowanej,https://example.com/pracownicy/mariusz-krawczyk/,M,2026-01-01 12:00:00
+mgr inż.,Monika,Michalak,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/monika-michalak/,K,2026-01-01 12:00:00
+mgr,Michał,Zieliński,Katedra Logistyki i Transportu,https://example.com/pracownicy/michal-zielinski/,M,2026-01-01 12:00:00
+mgr inż.,Robert,Jabłoński,Dział Obsługi Studentów,https://example.com/pracownicy/robert-jablonski/,M,2026-01-01 12:00:00
+dr,Katarzyna,Nowak,Biblioteka Główna,https://example.com/pracownicy/katarzyna-nowak/,K,2026-01-01 12:00:00
+,Małgorzata,Grabowska-Szymańska,Katedra Analizy Danych,https://example.com/pracownicy/malgorzata-grabowska-szymanska/,K,2026-01-01 12:00:00
+,Marek,Pawlak,Instytut Nauk o Środowisku,https://example.com/pracownicy/marek-pawlak/,M,2026-01-01 12:00:00
+dr hab.,Ewa,Ostrowska,Dział Administracyjny,https://example.com/pracownicy/ewa-ostrowska/,K,2026-01-01 12:00:00
+dr hab. inż.,Szymon,Pawłowski,Dział Informatyki,https://example.com/pracownicy/szymon-pawlowski/,M,2026-01-01 12:00:00
+prof. dr hab. inż.,Anna,Król,Katedra Mechaniki Stosowanej,https://example.com/pracownicy/anna-krol/,K,2026-01-01 12:00:00
+dr,Patrycja,Adamczyk,Biblioteka Główna,https://example.com/pracownicy/patrycja-adamczyk/,K,2026-01-01 12:00:00
+dr inż.,Artur,Szymański,Katedra Systemów Cyfrowych; Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/artur-szymanski/,M,2026-01-01 12:00:00
+dr,Łukasz,Kowalski,Katedra Systemów Cyfrowych,https://example.com/pracownicy/lukasz-kowalski/,M,2026-01-01 12:00:00
+dr inż.,Szymon,Piotrowski,Katedra Systemów Cyfrowych; Katedra Matematyki Stosowanej,https://example.com/pracownicy/szymon-piotrowski/,M,2026-01-01 12:00:00
+dr,Adam,Dąbrowski,Katedra Analizy Danych,https://example.com/pracownicy/adam-dabrowski/,M,2026-01-01 12:00:00
+,Paweł,Szewczyk,Katedra Systemów Cyfrowych; Dział Obsługi Studentów,https://example.com/pracownicy/pawel-szewczyk/,M,2026-01-01 12:00:00
+mgr,Marek,Sikora,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/marek-sikora/,M,2026-01-01 12:00:00
+,Dariusz,Wójcik,Katedra Matematyki Stosowanej,https://example.com/pracownicy/dariusz-wojcik/,M,2026-01-01 12:00:00
+dr,Rafał,Stępień,Katedra Mechaniki Stosowanej,https://example.com/pracownicy/rafal-stepien/,M,2026-01-01 12:00:00
+"dr hab. inż., prof. uczelni",Dorota,Pawlak,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/dorota-pawlak/,K,2026-01-01 12:00:00
+,Marcin,Kozłowski,Katedra Systemów Cyfrowych,https://example.com/pracownicy/marcin-kozlowski/,M,2026-01-01 12:00:00
+dr hab. inż.,Robert,Adamczyk,Instytut Nauk o Środowisku; Katedra Energetyki Odnawialnej,https://example.com/pracownicy/robert-adamczyk/,M,2026-01-01 12:00:00
+,Sylwia,Zielińska,Katedra Analizy Danych,https://example.com/pracownicy/sylwia-zielinska/,K,2026-01-01 12:00:00
+dr,Kamil,Wiśniewski,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/kamil-wisniewski/,M,2026-01-01 12:00:00
+dr inż.,Michał,Walczak,Katedra Systemów Cyfrowych,https://example.com/pracownicy/michal-walczak/,M,2026-01-01 12:00:00
+mgr inż.,Sylwia,Szewczyk,Katedra Systemów Cyfrowych,https://example.com/pracownicy/sylwia-szewczyk/,K,2026-01-01 12:00:00
+dr,Agnieszka,Malinowska,Katedra Logistyki i Transportu; Instytut Automatyki Przemysłowej,https://example.com/pracownicy/agnieszka-malinowska/,K,2026-01-01 12:00:00
+dr inż.,Patrycja,Baran,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/patrycja-baran/,K,2026-01-01 12:00:00
+,Małgorzata,Walczak,Katedra Matematyki Stosowanej,https://example.com/pracownicy/malgorzata-walczak/,K,2026-01-01 12:00:00
+mgr,Monika,Krawczyk,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/monika-krawczyk/,K,2026-01-01 12:00:00
+dr,Małgorzata,Kamińska,Instytut Nauk o Środowisku,https://example.com/pracownicy/malgorzata-kaminska/,K,2026-01-01 12:00:00
+dr,Tomasz,Rutkowski,Dział Obsługi Studentów,https://example.com/pracownicy/tomasz-rutkowski/,M,2026-01-01 12:00:00
+mgr inż.,Andrzej,Kamiński,Katedra Analizy Danych,https://example.com/pracownicy/andrzej-kaminski/,M,2026-01-01 12:00:00
+,Jakub,Kozłowski,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/jakub-kozlowski/,M,2026-01-01 12:00:00
+dr,Karolina,Piotrowska,Dział Informatyki,https://example.com/pracownicy/karolina-piotrowska/,K,2026-01-01 12:00:00
+dr hab. inż.,Kamil,Malinowski,Katedra Zarządzania Procesami,https://example.com/pracownicy/kamil-malinowski/,M,2026-01-01 12:00:00
+mgr,Beata,Szymańska,Dział Obsługi Studentów,https://example.com/pracownicy/beata-szymanska/,K,2026-01-01 12:00:00
+mgr inż.,Jakub,Majewski,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/jakub-majewski/,M,2026-01-01 12:00:00
+dr hab.,Aleksandra,Jaworska-Majewska,Katedra Matematyki Stosowanej,https://example.com/pracownicy/aleksandra-jaworska-majewska/,K,2026-01-01 12:00:00
+mgr,Szymon,Baran,Katedra Zarządzania Procesami,https://example.com/pracownicy/szymon-baran/,M,2026-01-01 12:00:00
+dr inż.,Barbara,Nowak,Katedra Matematyki Stosowanej,https://example.com/pracownicy/barbara-nowak/,K,2026-01-01 12:00:00
+mgr,Dariusz,Górski,Katedra Analizy Danych,https://example.com/pracownicy/dariusz-gorski/,M,2026-01-01 12:00:00
+dr inż.,Adam,Jabłoński-Krawczyk,Zakład Języków Obcych,https://example.com/pracownicy/adam-jablonski-krawczyk/,M,2026-01-01 12:00:00
+mgr,Paulina,Mazur,Katedra Analizy Danych; Katedra Energetyki Odnawialnej,https://example.com/pracownicy/paulina-mazur/,K,2026-01-01 12:00:00
+mgr inż.,Natalia,Sikora,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/natalia-sikora/,K,2026-01-01 12:00:00
+,Barbara,Rutkowska,Dział Administracyjny,https://example.com/pracownicy/barbara-rutkowska/,K,2026-01-01 12:00:00
+,Marek,Majewski,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/marek-majewski/,M,2026-01-01 12:00:00
+,Krzysztof,Witkowski,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/krzysztof-witkowski/,M,2026-01-01 12:00:00
+dr inż.,Dorota,Michalska,Katedra Logistyki i Transportu,https://example.com/pracownicy/dorota-michalska/,K,2026-01-01 12:00:00
+dr,Andrzej,Walczak,Katedra Logistyki i Transportu,https://example.com/pracownicy/andrzej-walczak/,M,2026-01-01 12:00:00
+dr,Iwona,Sikora,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/iwona-sikora/,K,2026-01-01 12:00:00
+dr inż.,Paulina,Jankowska,Dział Administracyjny,https://example.com/pracownicy/paulina-jankowska/,K,2026-01-01 12:00:00
+dr,Bartosz,Zieliński,Dział Administracyjny; Katedra Mechaniki Stosowanej,https://example.com/pracownicy/bartosz-zielinski/,M,2026-01-01 12:00:00
+dr hab. inż.,Paweł,Walczak,Dział Obsługi Studentów,https://example.com/pracownicy/pawel-walczak/,M,2026-01-01 12:00:00
+dr hab. inż.,Weronika,Jabłońska,Instytut Nauk o Środowisku,https://example.com/pracownicy/weronika-jablonska/,K,2026-01-01 12:00:00
+prof. dr hab. inż.,Renata,Rutkowska,Katedra Systemów Cyfrowych,https://example.com/pracownicy/renata-rutkowska/,K,2026-01-01 12:00:00
+mgr inż.,Kamil,Wójcik,Dział Obsługi Studentów,https://example.com/pracownicy/kamil-wojcik/,M,2026-01-01 12:00:00
+mgr,Paweł,Michalski,Katedra Matematyki Stosowanej,https://example.com/pracownicy/pawel-michalski/,M,2026-01-01 12:00:00
+,Michał,Dąbrowski,Instytut Nauk o Środowisku,https://example.com/pracownicy/michal-dabrowski/,M,2026-01-01 12:00:00
+dr,Iwona,Stępień,Katedra Analizy Danych,https://example.com/pracownicy/iwona-stepien/,K,2026-01-01 12:00:00
+,Paweł,Walczak-Nowak,Katedra Analizy Danych,https://example.com/pracownicy/pawel-walczak-nowak/,M,2026-01-01 12:00:00
+prof. dr hab. inż.,Adam,Majewski,Katedra Systemów Cyfrowych,https://example.com/pracownicy/adam-majewski/,M,2026-01-01 12:00:00
+,Natalia,Mazur,Katedra Systemów Cyfrowych,https://example.com/pracownicy/natalia-mazur/,K,2026-01-01 12:00:00
+,Barbara,Baran,Katedra Zarządzania Procesami,https://example.com/pracownicy/barbara-baran/,K,2026-01-01 12:00:00
+,Łukasz,Nowicki,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/lukasz-nowicki/,M,2026-01-01 12:00:00
+dr hab.,Ewa,Szymańska,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/ewa-szymanska/,K,2026-01-01 12:00:00
+mgr,Ewa,Dudek,Dział Informatyki,https://example.com/pracownicy/ewa-dudek/,K,2026-01-01 12:00:00
+,Bartosz,Michalski,Katedra Energetyki Odnawialnej; Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/bartosz-michalski/,M,2026-01-01 12:00:00
+dr,Dariusz,Woźniak,Katedra Systemów Cyfrowych,https://example.com/pracownicy/dariusz-wozniak/,M,2026-01-01 12:00:00
+dr hab.,Alicja,Szewczyk-Rutkowska,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/alicja-szewczyk-rutkowska/,K,2026-01-01 12:00:00
+mgr,Dorota,Baran,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/dorota-baran/,K,2026-01-01 12:00:00
+dr inż.,Maria,Lewandowska,Katedra Analizy Danych,https://example.com/pracownicy/maria-lewandowska/,K,2026-01-01 12:00:00
+mgr,Mariusz,Kowalski,Katedra Energetyki Odnawialnej; Katedra Zarządzania Procesami,https://example.com/pracownicy/mariusz-kowalski/,M,2026-01-01 12:00:00
+mgr,Piotr,Wiśniewski,Katedra Analizy Danych,https://example.com/pracownicy/piotr-wisniewski/,M,2026-01-01 12:00:00
+,Marek,Dąbrowski,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/marek-dabrowski/,M,2026-01-01 12:00:00
+dr,Rafał,Grabowski,Dział Obsługi Studentów,https://example.com/pracownicy/rafal-grabowski/,M,2026-01-01 12:00:00
+dr,Jan,Mazur,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/jan-mazur/,M,2026-01-01 12:00:00
+mgr inż.,Ewa,Malinowska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/ewa-malinowska/,K,2026-01-01 12:00:00
+dr,Marek,Michalski,Dział Obsługi Studentów,https://example.com/pracownicy/marek-michalski/,M,2026-01-01 12:00:00
+mgr,Michał,Sikora,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/michal-sikora/,M,2026-01-01 12:00:00
+,Aleksandra,Szymańska,Zakład Języków Obcych,https://example.com/pracownicy/aleksandra-szymanska/,K,2026-01-01 12:00:00
+dr,Maria,Pawłowska,Katedra Systemów Cyfrowych,https://example.com/pracownicy/maria-pawlowska/,K,2026-01-01 12:00:00
+mgr,Maria,Krawczyk,Instytut Nauk o Środowisku,https://example.com/pracownicy/maria-krawczyk/,K,2026-01-01 12:00:00
+dr,Weronika,Wiśniewska,Biblioteka Główna,https://example.com/pracownicy/weronika-wisniewska/,K,2026-01-01 12:00:00
+dr hab.,Bartosz,Wiśniewski,Biblioteka Główna,https://example.com/pracownicy/bartosz-wisniewski/,M,2026-01-01 12:00:00
+mgr,Krzysztof,Król,Instytut Nauk o Środowisku,https://example.com/pracownicy/krzysztof-krol/,M,2026-01-01 12:00:00
+dr inż.,Krzysztof,Górski,Katedra Analizy Danych,https://example.com/pracownicy/krzysztof-gorski/,M,2026-01-01 12:00:00
+dr inż.,Robert,Szewczyk,Katedra Materiałów i Konstrukcji; Katedra Energetyki Odnawialnej,https://example.com/pracownicy/robert-szewczyk/,M,2026-01-01 12:00:00
+dr inż.,Joanna,Wiśniewska-Malinowska,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/joanna-wisniewska-malinowska/,K,2026-01-01 12:00:00
+mgr,Rafał,Michalski,Instytut Nauk o Środowisku,https://example.com/pracownicy/rafal-michalski/,M,2026-01-01 12:00:00
+mgr inż.,Patrycja,Woźniak,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/patrycja-wozniak/,K,2026-01-01 12:00:00
+mgr,Sebastian,Dąbrowski,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/sebastian-dabrowski/,M,2026-01-01 12:00:00
+dr inż.,Aleksandra,Lewandowska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/aleksandra-lewandowska/,K,2026-01-01 12:00:00
+mgr,Grzegorz,Lewandowski,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/grzegorz-lewandowski/,M,2026-01-01 12:00:00
+mgr,Joanna,Wieczorek,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/joanna-wieczorek/,K,2026-01-01 12:00:00
+dr inż.,Piotr,Kowalski,Katedra Logistyki i Transportu,https://example.com/pracownicy/piotr-kowalski/,M,2026-01-01 12:00:00
+mgr,Justyna,Kozłowska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/justyna-kozlowska/,K,2026-01-01 12:00:00
+dr,Renata,Sikora,Katedra Zarządzania Procesami,https://example.com/pracownicy/renata-sikora/,K,2026-01-01 12:00:00
+mgr,Marta,Szymańska,Dział Obsługi Studentów,https://example.com/pracownicy/marta-szymanska/,K,2026-01-01 12:00:00
+mgr inż.,Magdalena,Nowicka,Katedra Logistyki i Transportu,https://example.com/pracownicy/magdalena-nowicka/,K,2026-01-01 12:00:00
+dr hab. inż.,Barbara,Zielińska,Katedra Analizy Danych,https://example.com/pracownicy/barbara-zielinska/,K,2026-01-01 12:00:00
+mgr,Rafał,Piotrowski,Instytut Nauk o Środowisku,https://example.com/pracownicy/rafal-piotrowski/,M,2026-01-01 12:00:00
+mgr inż.,Renata,Majewska,Katedra Zarządzania Procesami,https://example.com/pracownicy/renata-majewska/,K,2026-01-01 12:00:00
+dr,Rafał,Pawłowski,Dział Informatyki,https://example.com/pracownicy/rafal-pawlowski/,M,2026-01-01 12:00:00
+mgr,Renata,Mazur,Dział Obsługi Studentów,https://example.com/pracownicy/renata-mazur/,K,2026-01-01 12:00:00
+prof. dr hab. inż.,Bartosz,Witkowski,Instytut Nauk o Środowisku,https://example.com/pracownicy/bartosz-witkowski/,M,2026-01-01 12:00:00
+,Mariusz,Wieczorek,Katedra Mechaniki Stosowanej,https://example.com/pracownicy/mariusz-wieczorek/,M,2026-01-01 12:00:00
+dr,Robert,Król,Dział Obsługi Studentów,https://example.com/pracownicy/robert-krol/,M,2026-01-01 12:00:00
+dr inż.,Rafał,Sikora,Katedra Zarządzania Procesami,https://example.com/pracownicy/rafal-sikora/,M,2026-01-01 12:00:00
+,Jakub,Rutkowski,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/jakub-rutkowski/,M,2026-01-01 12:00:00
+mgr,Ewa,Jankowska,Katedra Zarządzania Procesami,https://example.com/pracownicy/ewa-jankowska/,K,2026-01-01 12:00:00
+dr,Grzegorz,Kowalski,Dział Administracyjny,https://example.com/pracownicy/grzegorz-kowalski/,M,2026-01-01 12:00:00
+mgr inż.,Dorota,Sikora,Instytut Nauk o Środowisku,https://example.com/pracownicy/dorota-sikora/,K,2026-01-01 12:00:00
+dr,Tomasz,Kamiński,Instytut Nauk o Środowisku,https://example.com/pracownicy/tomasz-kaminski/,M,2026-01-01 12:00:00
+mgr,Marcin,Rutkowski,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/marcin-rutkowski/,M,2026-01-01 12:00:00
+dr inż.,Karolina,Pawlak,Dział Informatyki,https://example.com/pracownicy/karolina-pawlak/,K,2026-01-01 12:00:00
+dr,Paweł,Lewandowski-Pawlak,Katedra Zarządzania Procesami,https://example.com/pracownicy/pawel-lewandowski-pawlak/,M,2026-01-01 12:00:00
+dr,Justyna,Olszewska,Dział Administracyjny,https://example.com/pracownicy/justyna-olszewska/,K,2026-01-01 12:00:00
+mgr,Julia,Baran,Katedra Zarządzania Procesami,https://example.com/pracownicy/julia-baran/,K,2026-01-01 12:00:00
+"dr hab. inż., prof. uczelni",Wojciech,Ostrowski,Katedra Mechaniki Stosowanej,https://example.com/pracownicy/wojciech-ostrowski/,M,2026-01-01 12:00:00
+dr inż.,Grzegorz,Kamiński,Instytut Nauk o Środowisku,https://example.com/pracownicy/grzegorz-kaminski/,M,2026-01-01 12:00:00
+mgr,Renata,Szewczyk,Katedra Logistyki i Transportu,https://example.com/pracownicy/renata-szewczyk/,K,2026-01-01 12:00:00
+dr hab. inż.,Maria,Rutkowska,Katedra Materiałów i Konstrukcji,https://example.com/pracownicy/maria-rutkowska/,K,2026-01-01 12:00:00
+,Marcin,Szewczyk,Katedra Energetyki Odnawialnej,https://example.com/pracownicy/marcin-szewczyk/,M,2026-01-01 12:00:00
+mgr inż.,Renata,Grabowska-Mazur,Instytut Automatyki Przemysłowej,https://example.com/pracownicy/renata-grabowska-mazur/,K,2026-01-01 12:00:00
+dr,Bartosz,Szymański,Katedra Zarządzania Procesami,https://example.com/pracownicy/bartosz-szymanski/,M,2026-01-01 12:00:00

@@ -25,8 +25,7 @@ Projekt powstał na zaliczenie przedmiotu **Analiza źródeł danych** (Politech
 - [Rozwiązywanie problemów](#rozwiązywanie-problemów)
 - [Technologie](#technologie)
 - [Autorzy](#autorzy)
-- [Wykorzystanie narzędzi AI](#wykorzystanie-narzędzi-ai)
-- [Licencja](#licencja)
+- [Prowadzący](#prowadząca) 
 
 ## Funkcje
 
@@ -192,16 +191,9 @@ Autorzy nie ponoszą odpowiedzialności za sposób wykorzystania programu.
 | matplotlib | wykresy |
 | tkinter, threading | okno aplikacji i praca w tle |
 
-## Autorzy
+## Autor
 
-Jakub Kulig, Miłosz Kapek, Kacper Łapajski
+Jakub Kulig
 
+## Prowadząca 
 Prowadząca: dr inż. Alina Kaleta-Jurowska
-
-## Wykorzystanie narzędzi AI
-
-Przy tworzeniu kodu i dokumentacji korzystano z narzędzi AI (Claude, Gemini). Analiza struktury strony, testowanie, weryfikacja wyników i decyzje projektowe zostały wykonane przez zespół.
-
-## Licencja
-
-*(do uzupełnienia, np. MIT. Wybór licencji: https://choosealicense.com)*

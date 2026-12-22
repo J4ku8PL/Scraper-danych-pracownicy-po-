@@ -1,0 +1,22 @@
+# dane osobowe pobrane ze strony uczelni - nie publikujemy
+*.csv
+# wyjątek: plik z fikcyjnymi danymi przykładowymi
+!dane_przykladowe/*.csv
+*.html
+*.png
+# zrzuty ekranu do README są dozwolone
+!docs/*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# edytor
+.vscode/
+.idea/
+
+# systemowe
+Thumbs.db
+.DS_Store
