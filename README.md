@@ -25,7 +25,7 @@ Projekt powstał na zaliczenie przedmiotu **Analiza źródeł danych** (Politech
 - [Rozwiązywanie problemów](#rozwiązywanie-problemów)
 - [Technologie](#technologie)
 - [Autorzy](#autorzy)
-- [Prowadzący](#prowadząca) 
+ 
 
 ## Funkcje
 
@@ -194,6 +194,3 @@ Autorzy nie ponoszą odpowiedzialności za sposób wykorzystania programu.
 ## Autor
 
 Jakub Kulig
-
-## Prowadząca 
-Prowadząca: dr inż. Alina Kaleta-Jurowska
