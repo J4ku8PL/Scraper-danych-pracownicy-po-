@@ -24,7 +24,7 @@ Projekt powstał na zaliczenie przedmiotu **Analiza źródeł danych** (Politech
 - [Prywatność i etyka](#prywatność-i-etyka)
 - [Rozwiązywanie problemów](#rozwiązywanie-problemów)
 - [Technologie](#technologie)
-- [Autor](#autor)
+- [Autorzy i podział ról](#autorzy-i-podział-ról)
  
 
 ## Funkcje
@@ -40,9 +40,9 @@ Projekt powstał na zaliczenie przedmiotu **Analiza źródeł danych** (Politech
 ## Zrzuty ekranu
 
 
-[Okno główne](docs/main.png)
-[Pokazana lista z wyszukiwarką](docs/list.png)
-[Dashboard](docs/stats.png)
+![Okno główne](docs/main.png)
+![Pokazana lista z wyszukiwarką](docs/list.png)
+![Dashboard](docs/stats.png)
 
 
 
@@ -73,7 +73,7 @@ flowchart LR
 
 
 
-Zawsze instaluj biblioteki tym interpreterem, którym uruchamiasz program (`python -m pip ...`), bo zwykłe `pip install` bywa przypisane do innej instalacji Pythona.
+Biblioteki do pobrania ( `python -m pip install -r requirements.txt` )
 
 ## Uruchomienie
 
@@ -81,7 +81,7 @@ Zawsze instaluj biblioteki tym interpreterem, którym uruchamiasz program (`pyth
 python gui.py
 ```
 
-1. Kliknij **Odświerz**, aby pobrać aktualną listę (pełne pobranie trwa kilka minut, postęp widać na pasku).
+1. Kliknij **Odśwież**, aby pobrać aktualną listę (pełne pobranie trwa kilka minut, postęp widać na pasku).
 2. Wpisz fragment tekstu w pole **Szukaj**, aby przefiltrować listę (tytuł, imię, nazwisko lub jednostka).
 3. Kliknij **Statystyki**, aby otworzyć dashboard. Dwuklik na wykresie powiększa go, a **Zapisz wykresy** zapisuje wszystkie jako PNG.
 4. Przycisk **Lista** chowa i pokazuje tabelę.
@@ -106,7 +106,7 @@ Prawdziwe dane (imiona i nazwiska pracowników) nie są częścią repozytorium.
 
 3. Uruchom `python gui.py`. Tabela i statystyki pokażą dane przykładowe.
 
-Kliknięcie **Odświerz** zastępuje plik prawdziwymi danymi ze strony uczelni (pobranymi lokalnie na Twój komputer).
+Kliknięcie **Odśwież** zastępuje plik prawdziwymi danymi ze strony uczelni (pobranymi lokalnie na Twój komputer).
 
 ## Konfiguracja
 
@@ -192,6 +192,10 @@ Autorzy nie ponoszą odpowiedzialności za sposób wykorzystania programu.
 | matplotlib | wykresy |
 | tkinter, threading | okno aplikacji i praca w tle |
 
-## Autor
+## Autorzy i podział ról
 
-Jakub Kulig
+Projekt został zrealizowany w ramach zajęć grupowych z przedmiotu **Analiza źródeł danych** na **Politechnice Opolskiej** (kierunek: Analityka Danych w Biznesie).
+
+* **Jakub** – pełna implementacja techniczna projektu: web scraping (Playwright, BeautifulSoup), logika aplikacji, interfejs graficzny (Tkinter), generowanie statystyk oraz przygotowanie repozytorium.
+* **Zespół projektowy** – dobór, analiza i weryfikacja źródła danych do scrapowania.
+
